@@ -1,0 +1,7 @@
+customer_id,customer_name,city,segment
+C001,Ravi,Bangalore,Consumer
+C002,Anita,Chennai,Corporate
+C003,Suresh,Mumbai,Consumer
+C004,Neha,Delhi,Home Office
+C005,Karthik,Bangalore,Corporate
+C006,Pooja,Hyderabad,Consumer
